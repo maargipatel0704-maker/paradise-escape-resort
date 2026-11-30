@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paradise Escape | Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🌴 Paradise Escape</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <a href="contact.html" class="nav-btn">Book Now</a>
+</header>
+
+<!-- BANNER -->
+<section class="inner-banner contact-banner">
+    <span>✦ WE ARE HERE FOR YOU ✦</span>
+    <h1>Let's Plan Your<br>Perfect Escape.</h1>
+    <p>Tell us about your dream holiday.</p>
+</section>
+
+<!-- CONTACT INFORMATION -->
+<section class="section contact-section">
+
+    <div class="contact-info">
+        <span class="small-title">GET IN TOUCH</span>
+        <h2>We'd Love To<br>Welcome You!</h2>
+
+        <p>Have questions or planning a vacation? Contact us.
+        We are happy to help you.</p>
+
+        <div class="contact-item">
+            <span>📍</span>
+            <div>
+                <h3>Our Location</h3>
+                <p>Gujarat, India</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>📞</span>
+            <div>
+                <h3>Phone Number</h3>
+                <p>+91 9876543210</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>✉️</span>
+            <div>
+                <h3>Email Address</h3>
+                <p>paradiseescape@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>🕒</span>
+            <div>
+                <h3>Reception Hours</h3>
+                <p>Available 24 Hours</p>
+            </div>
+        </div>
+
+        <div class="contact-highlight">
+            ✨ Your comfort and happiness are our priority!
+        </div>
+    </div>
+
+    <!-- BOOKING FORM -->
+    <div class="booking-box">
+        <span class="small-title">RESERVATION ENQUIRY</span>
+        <h2>Book Your Stay</h2>
+        <p>Fill in the details below to send your enquiry.</p>
+
+        <form id="bookingForm">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="name"
+                           placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="email"
+                           placeholder="Your email" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="tel" id="phone"
+                       placeholder="10-digit mobile number"
+                       pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Check-in *</label>
+                    <input type="date" id="checkin" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Check-out *</label>
+                    <input type="date" id="checkout" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Guests</label>
+                    <select id="guests" required>
+                        <option value="">Select guests</option>
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4 Guests</option>
+                        <option>5+ Guests</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Room Type *</label>
+                    <select id="room" required>
+                        <option value="">Choose room</option>
+                        <option>Deluxe Room</option>
+                        <option>Luxury Room</option>
+                        <option>Family Suite</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Your Message</label>
+                <textarea id="message"
+                          placeholder="Tell us about your requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="btn submit-btn">
+                Send Booking Enquiry →
+            </button>
+
+            <p class="form-note">
+                * This is a project demonstration form.
+            </p>
+
+        </form>
+    </div>
+</section>
+
+<footer>
+    <h2>🌴 Paradise Escape Resort</h2>
+    <p>Relax • Refresh • Reconnect</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <p>© 2026 Paradise Escape Resort | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
